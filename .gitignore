@@ -1,0 +1,5 @@
+Vdovenko/
+__pycache__/
+*.pyc
+.env
+.vscode/
